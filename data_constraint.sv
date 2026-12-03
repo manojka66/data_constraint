@@ -2,6 +2,6 @@ class data_class;
 
 rand shortint data;
 
-constraint data_cons {data inside {[0:20]};}
+constraint data_cons {data inside {[0:30]};}
   
 endclass
